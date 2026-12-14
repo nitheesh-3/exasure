@@ -1,0 +1,5 @@
+# PLACEHOLDER origin: replace https://exasure.example with the approved production domain before launch.
+User-agent: *
+Allow: /
+
+Sitemap: https://exasure.example/sitemap.xml

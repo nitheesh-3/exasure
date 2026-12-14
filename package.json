@@ -1,0 +1,22 @@
+{
+  "name": "exasure-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exasure.ai homepage and Intelligent Document Processing page: responsive Bootstrap 5.3 build with technical SEO",
+  "type": "module",
+  "scripts": {
+    "build": "node build/build.mjs",
+    "test": "node qa/audit.mjs",
+    "validate": "html-validate index.html product.html",
+    "parity": "node qa/parity.mjs reference/original-design.html",
+    "screenshots": "node qa/screenshots.mjs"
+  },
+  "devDependencies": {
+    "bootstrap": "5.3.9",
+    "esbuild": "^0.28.2",
+    "html-validate": "^11.29.0",
+    "playwright-core": "^1.66.0",
+    "purgecss": "^9.1.0",
+    "sass": "^1.109.0"
+  }
+}
